@@ -8,7 +8,9 @@ const Navbar = () => {
     <header className="navbar">
       <div className="nav-logo">
         <img src={profile} alt="profile" />
-        <span>Daksh Pokhriyal</span>
+        <a className="qqw" href="/">
+          <span>Daksh Pokhriyal</span>
+        </a>
       </div>
 
 
